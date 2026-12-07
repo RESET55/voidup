@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как начать · VOID UP SAIT</title>
+<link rel="icon" href="voidup.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon192.png"><meta name="theme-color" content="#000000">
+<style>
+*{box-sizing:border-box}
+:root{--bg1:#000;--bg2:#3b1470;--text:#eadcff;--card:#1a0f2b;--line:#4c2a80;--soft:#2e1b4d;--head:#c9a6ff;--acc:#b58cff;--btn:#7b2ff7;--muted:#b9a5d9;--onbtn:#fff}
+:root[data-th="light"]{--bg1:#f7f2ff;--bg2:#dccbff;--text:#2a1450;--card:#fff;--line:#cdb8f5;--soft:#eadff9;--head:#5b21b6;--acc:#6d28d9;--btn:#6d28d9;--muted:#6b5a8e}
+:root[data-th="newyear"]{--bg1:#000;--bg2:#7a1420;--card:#2a0f14;--line:#a3303d;--soft:#4a1a21;--head:#ffb3ba;--acc:#ff8a95;--btn:#d62839;--text:#fff1f1;--muted:#f0c4c8}
+:root[data-th="halloween"]{--bg1:#000;--bg2:#6b3300;--card:#1f1205;--line:#a35a14;--soft:#3a2208;--head:#ffb866;--acc:#ff9a3d;--btn:#ff7a00;--text:#ffe9d2;--muted:#e6c7a0;--onbtn:#1a0e00}
+html{background:var(--bg1)}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--bg1),var(--bg2));color:var(--text);font:17px/1.5 "Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px}
+header{text-align:center;position:relative}.logo{width:120px;border-radius:28px}
+h1{margin:8px 0;letter-spacing:.08em;color:var(--head)}
+#tg{position:absolute;right:0;top:0;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px;cursor:pointer}
+#st{display:inline-block;margin:6px 0 0;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px}
+#st.on{color:#3ddc97;border-color:#3ddc97}#st.off{color:#ffb86b;border-color:#ffb86b}
+:root[data-th="light"] #st.on{color:#0b7a4b;border-color:#0b7a4b}:root[data-th="light"] #st.off{color:#a85a00;border-color:#a85a00}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px 20px;margin-top:20px}
+h2{color:var(--acc);font-size:20px}
+a{color:var(--head)}
+.btn{display:block;text-align:center;background:var(--btn);color:var(--onbtn);text-decoration:none;padding:12px 14px;border-radius:12px;font-weight:600}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;color:var(--acc);font-size:14px;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--soft);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.os{display:flex;align-items:center;gap:10px;font-weight:600;white-space:nowrap}
+.ico{width:30px;height:30px;color:var(--acc);flex:none}
+td small{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+@media (max-width:600px){
+ thead{display:none}
+ table,tbody,tr,td{display:block}
+ tr{padding:14px 0;border-bottom:1px solid var(--soft)}tr:last-child{border-bottom:0}
+ td{border:0;padding:4px 0}
+ td[data-l]::before{content:attr(data-l) ": ";color:var(--acc);font-size:14px}
+}
+.nv{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+.nv a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:15px}
+.nv a.cur{background:var(--btn);color:var(--onbtn);border-color:var(--btn)}
+.step{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--soft)}.step:last-child{border-bottom:0}
+.step svg{width:54px;height:54px;flex:none;color:var(--acc)}.step h3{margin:0 0 4px;color:var(--head);font-size:19px}.step p{margin:0}
+.news h3{margin:0;color:var(--head)}.news small{color:var(--muted)}
+.g{padding:12px 0;border-bottom:1px solid var(--soft)}.g:last-child{border-bottom:0}.g b{color:var(--head)}.g small{color:var(--muted);margin-left:8px}
+form.gf{display:grid;gap:10px}
+.gf input,.gf textarea{width:100%;background:var(--soft);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+.gf button{background:var(--btn);color:var(--onbtn);border:0;border-radius:12px;padding:12px;font:inherit;font-weight:600;cursor:pointer}
+.gf button:disabled{opacity:.6}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#gm{min-height:1.4em;color:var(--muted)}
+code{background:var(--soft);padding:1px 6px;border-radius:6px}
+#inst{display:none;width:100%;border:0;font:inherit;cursor:pointer;margin-top:12px}
+</style>
+</head><body><main>
+<header><button id="tg" type="button" aria-label="Тема">Тема</button><img class="logo" src="voidup.png" alt=""><h1>Как начать</h1>
+<nav class="nv"><a href="./">Главная</a><a href="how.html" class="cur">Как начать</a><a href="news.html">Что нового</a><a href="guest.html">Гостевая книга</a></nav></header>
+<section><h2>Как начать пользоваться Войдом</h2><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 20h14"/></svg><div><h3>1. Поставьте приложение</h3><p>Телефон Android: на главной странице нажмите «Скачать APK», откройте файл и разрешите установку. iPhone и iPad: откройте VOID UP в Safari, нажмите «Поделиться» и «На экран Домой». Компьютер: скачайте ярлык или откройте VOID UP в браузере.</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg><div><h3>2. Зарегистрируйтесь</h3><p>Нажмите «Регистрация», введите почту, имя и пароль (не короче 10 символов), повторите пароль и поставьте галочку «Я не робот».</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9"/></svg><div><h3>3. Дождитесь одобрения</h3><p>Заявку одобряет хозяин. Ему приходит сообщение, обычно это быстро. После этого можно входить.</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><div><h3>4. Напишите Войду</h3><p>Просто пишите, как другу. Он помнит разговор, у каждого человека своя память. Если ответа нет, значит, компьютер хозяина выключен: загляните позже.</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><div><h3>5. Что ему сказать</h3><p>Попробуйте: <code>погода</code>, <code>10 км в мили</code>, <code>крестики-нолики</code>, <code>шпион 4</code>, <code>что такое радуга</code>, <code>будет ли дождь</code>, <code>таймер 5 минут</code>.</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9v6h4l5 4V5L9 9zM17 9a4 4 0 0 1 0 6"/></svg><div><h3>6. Включите голос</h3><p>Нажмите значок с полосками (эквалайзер) в верхней строке кнопок, и Войд будет отвечать спокойным мужским голосом. Снова нажмите, чтобы выключить.</p></div></div><div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><div><h3>Важно</h3><p>Войд — это ИИ, он может ошибаться: важное проверяйте. Не пишите ему пароли и номера карт.</p></div></div></section>
+</main>
+<script>
+(function(){
+var root=document.documentElement,tg=document.getElementById("tg");
+function get(k){try{return localStorage.getItem(k)||""}catch(e){return ""}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function season(){var d=new Date(),m=d.getMonth()+1,x=d.getDate();
+ if((m===12&&x>=15)||(m===1&&x<=10))return"newyear";if((m===10&&x>=25)||(m===11&&x===1))return"halloween";return""}
+function apply(){var v=get("th");if(!v)v=season()||(matchMedia("(prefers-color-scheme: light)").matches?"light":"");
+ if(v==="dark")v="";if(v)root.setAttribute("data-th",v);else root.removeAttribute("data-th");tg.textContent=v==="light"?"Тёмная":"Светлая"}
+tg.onclick=function(){put("th",root.getAttribute("data-th")==="light"?"dark":"light");apply()};
+apply();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+
+})();
+</script>
+</body></html>

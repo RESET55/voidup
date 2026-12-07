@@ -2,7 +2,9 @@
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VOID UP SAIT</title>
-<link rel="icon" href="voidup.png">
+<link rel="icon" href="voidup.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon192.png"><meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="VOID UP">
 <style>
 *{box-sizing:border-box}
 :root{--bg1:#000;--bg2:#3b1470;--text:#eadcff;--card:#1a0f2b;--line:#4c2a80;--soft:#2e1b4d;--head:#c9a6ff;--acc:#b58cff;--btn:#7b2ff7;--muted:#b9a5d9;--onbtn:#fff}
@@ -37,9 +39,24 @@ td small{display:block;color:var(--muted);font-size:14px;margin-top:6px}
  td{border:0;padding:4px 0}
  td[data-l]::before{content:attr(data-l) ": ";color:var(--acc);font-size:14px}
 }
+.nv{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 0}
+.nv a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:15px}
+.nv a.cur{background:var(--btn);color:var(--onbtn);border-color:var(--btn)}
+.step{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--soft)}.step:last-child{border-bottom:0}
+.step svg{width:54px;height:54px;flex:none;color:var(--acc)}.step h3{margin:0 0 4px;color:var(--head);font-size:19px}.step p{margin:0}
+.news h3{margin:0;color:var(--head)}.news small{color:var(--muted)}
+.g{padding:12px 0;border-bottom:1px solid var(--soft)}.g:last-child{border-bottom:0}.g b{color:var(--head)}.g small{color:var(--muted);margin-left:8px}
+form.gf{display:grid;gap:10px}
+.gf input,.gf textarea{width:100%;background:var(--soft);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+.gf button{background:var(--btn);color:var(--onbtn);border:0;border-radius:12px;padding:12px;font:inherit;font-weight:600;cursor:pointer}
+.gf button:disabled{opacity:.6}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#gm{min-height:1.4em;color:var(--muted)}
+code{background:var(--soft);padding:1px 6px;border-radius:6px}
+#inst{display:none;width:100%;border:0;font:inherit;cursor:pointer;margin-top:12px}
 </style></head><body><main>
 <header><button id="tg" type="button" aria-label="Тема">Тема</button><img class="logo" src="voidup.png" alt=""><h1>VOID UP SAIT</h1>
-<p>Наш семейный фиолетовый ИИ-друг</p><span id="st">Проверяю, на связи ли Войд…</span></header>
+<p>Наш семейный фиолетовый ИИ-друг</p><span id="st">Проверяю, на связи ли Войд…</span>
+<nav class="nv"><a href="./" class="cur">Главная</a><a href="how.html">Как начать</a><a href="news.html">Что нового</a><a href="guest.html">Гостевая книга</a></nav></header>
 
 <section><h2>Что умеет</h2><ul>
 <li>Общается и помнит разговор, у каждого своя память</li>
@@ -51,8 +68,8 @@ td small{display:block;color:var(--muted);font-size:14px;margin-top:6px}
 <section><h2>Скачать</h2>
 <table><thead><tr><th>Устройство</th><th>Что установится</th><th>Скачать</th></tr></thead><tbody>
 <tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Android</span></td><td data-l="Установится">Приложение со значком VOID UP</td><td><a class="btn" href="VOIDUP.apk" download>Скачать APK</a><small>Откройте файл и разрешите установку из браузера.</small></td></tr>
-<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M10.5 5h3M11 19h2"/></svg>iPhone</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
-<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M11 18h2"/></svg>iPad</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M10.5 5h3M11 19h2"/></svg>iPhone</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://paxt6u-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M11 18h2"/></svg>iPad</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://paxt6u-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
 <tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Windows</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Windows.zip" download>Скачать ярлык</a><small>Распакуйте и откройте. Или в Edge/Chrome: меню → «Установить как приложение».</small></td></tr>
 <tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2.5 19h19l-1.5-4H4z"/></svg>Mac</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Mac.zip" download>Скачать ярлык</a><small>Распакуйте и откройте. Или в Safari: «Файл» → «Добавить в Dock».</small></td></tr>
 <tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Linux</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Linux.zip" download>Скачать ярлык</a><small>Распакуйте, правая кнопка → «Разрешить запуск». Или в Chrome: меню → «Установить».</small></td></tr>
@@ -60,13 +77,14 @@ td small{display:block;color:var(--muted);font-size:14px;margin-top:6px}
 
 <section><h2>Без установки</h2>
 <p>Любой браузер открывает VOID UP сразу.</p>
-<a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть VOID UP</a></section>
+<a class="btn" href="https://paxt6u-163-245-59-238.a.2na.am">Открыть VOID UP</a>
+<button id="inst" class="btn" type="button">Установить сайт как приложение</button></section>
 
 <section><p>Чтобы войти, зарегистрируйтесь в приложении: почта и пароль. Я одобрю заявку, и можно пользоваться. VOID UP отвечает, когда мой компьютер включён.</p></section>
 </main>
 <script>
 (function(){
-var root=document.documentElement,tg=document.getElementById("tg"),st=document.getElementById("st"),ADDR="https://6kgdjy-163-245-59-238.a.2na.am";
+var root=document.documentElement,tg=document.getElementById("tg"),st=document.getElementById("st"),ADDR="https://paxt6u-163-245-59-238.a.2na.am";
 function get(k){try{return localStorage.getItem(k)||""}catch(e){return ""}}
 function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function season(){var d=new Date(),m=d.getMonth()+1,x=d.getDate();
@@ -83,6 +101,10 @@ function check(){var im=new Image(),done=false;
  im.onerror=function(){if(!done){done=true;clearTimeout(t);set(false)}};
  im.src=ADDR+"/icon192.png?"+Date.now()}
 check();setInterval(check,30000);
+var dp=null,ib=document.getElementById("inst");
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;ib.style.display="block"});
+ib.onclick=function(){if(dp){dp.prompt();dp=null;ib.style.display="none"}};
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
 </script>
 </body></html>
