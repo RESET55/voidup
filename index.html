@@ -4,19 +4,42 @@
 <title>VOID UP SAIT</title>
 <link rel="icon" href="voidup.png">
 <style>
-*{box-sizing:border-box}html{background:#000}
-body{margin:0;min-height:100vh;background:linear-gradient(#000,#3b1470);color:#eadcff;font:17px/1.5 "Segoe UI",sans-serif}
-main{max-width:640px;margin:0 auto;padding:32px 16px}
-header{text-align:center}header img{max-width:100%}.logo{width:120px;border-radius:28px}
-h1{margin:8px 0;letter-spacing:.08em;color:#c9a6ff}
-section{background:#1a0f2b;border:1px solid #4c2a80;border-radius:16px;padding:4px 20px 20px;margin-top:20px}
-h2{color:#b58cff;font-size:20px}
-a{color:#c9a6ff}
-.btn{display:block;text-align:center;background:#7b2ff7;color:#fff;text-decoration:none;padding:14px;border-radius:12px;margin-top:12px;font-weight:600}
+*{box-sizing:border-box}
+:root{--bg1:#000;--bg2:#3b1470;--text:#eadcff;--card:#1a0f2b;--line:#4c2a80;--soft:#2e1b4d;--head:#c9a6ff;--acc:#b58cff;--btn:#7b2ff7;--muted:#b9a5d9;--onbtn:#fff}
+:root[data-th="light"]{--bg1:#f7f2ff;--bg2:#dccbff;--text:#2a1450;--card:#fff;--line:#cdb8f5;--soft:#eadff9;--head:#5b21b6;--acc:#6d28d9;--btn:#6d28d9;--muted:#6b5a8e}
+:root[data-th="newyear"]{--bg1:#000;--bg2:#7a1420;--card:#2a0f14;--line:#a3303d;--soft:#4a1a21;--head:#ffb3ba;--acc:#ff8a95;--btn:#d62839;--text:#fff1f1;--muted:#f0c4c8}
+:root[data-th="halloween"]{--bg1:#000;--bg2:#6b3300;--card:#1f1205;--line:#a35a14;--soft:#3a2208;--head:#ffb866;--acc:#ff9a3d;--btn:#ff7a00;--text:#ffe9d2;--muted:#e6c7a0;--onbtn:#1a0e00}
+html{background:var(--bg1)}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--bg1),var(--bg2));color:var(--text);font:17px/1.5 "Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px}
+header{text-align:center;position:relative}.logo{width:120px;border-radius:28px}
+h1{margin:8px 0;letter-spacing:.08em;color:var(--head)}
+#tg{position:absolute;right:0;top:0;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px;cursor:pointer}
+#st{display:inline-block;margin:6px 0 0;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px}
+#st.on{color:#3ddc97;border-color:#3ddc97}#st.off{color:#ffb86b;border-color:#ffb86b}
+:root[data-th="light"] #st.on{color:#0b7a4b;border-color:#0b7a4b}:root[data-th="light"] #st.off{color:#a85a00;border-color:#a85a00}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px 20px;margin-top:20px}
+h2{color:var(--acc);font-size:20px}
+a{color:var(--head)}
+.btn{display:block;text-align:center;background:var(--btn);color:var(--onbtn);text-decoration:none;padding:12px 14px;border-radius:12px;font-weight:600}
 li{margin:6px 0}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;color:var(--acc);font-size:14px;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--soft);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.os{display:flex;align-items:center;gap:10px;font-weight:600;white-space:nowrap}
+.ico{width:30px;height:30px;color:var(--acc);flex:none}
+td small{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+@media (max-width:600px){
+ thead{display:none}
+ table,tbody,tr,td{display:block}
+ tr{padding:14px 0;border-bottom:1px solid var(--soft)}tr:last-child{border-bottom:0}
+ td{border:0;padding:4px 0}
+ td[data-l]::before{content:attr(data-l) ": ";color:var(--acc);font-size:14px}
+}
 </style></head><body><main>
-<header><img class="logo" src="voidup.png" alt=""><h1>VOID UP SAIT</h1>
-<p>Наш семейный фиолетовый ИИ-друг</p></header>
+<header><button id="tg" type="button" aria-label="Тема">Тема</button><img class="logo" src="voidup.png" alt=""><h1>VOID UP SAIT</h1>
+<p>Наш семейный фиолетовый ИИ-друг</p><span id="st">Проверяю, на связи ли Войд…</span></header>
 
 <section><h2>Что умеет</h2><ul>
 <li>Общается и помнит разговор, у каждого своя память</li>
@@ -25,17 +48,41 @@ li{margin:6px 0}
 <li>Считает примеры, ставит таймер и будильник</li>
 </ul><p>Это ИИ, и он может ошибаться: важное проверяйте.</p></section>
 
-<section><h2>Компьютер (Windows)</h2>
-<p>Скачайте архив, распакуйте и откройте ярлык VOID UP.</p>
-<a class="btn" href="VOIDUP-PC.zip" download>Скачать для ПК</a></section>
+<section><h2>Скачать</h2>
+<table><thead><tr><th>Устройство</th><th>Что установится</th><th>Скачать</th></tr></thead><tbody>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Android</span></td><td data-l="Установится">Приложение со значком VOID UP</td><td><a class="btn" href="VOIDUP.apk" download>Скачать APK</a><small>Откройте файл и разрешите установку из браузера.</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M10.5 5h3M11 19h2"/></svg>iPhone</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M11 18h2"/></svg>iPad</span></td><td data-l="Установится">Значок VOID UP на экране</td><td><a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть в Safari</a><small>В Safari: «Поделиться» → «На экран Домой».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Windows</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Windows.zip" download>Скачать ярлык</a><small>Распакуйте и откройте. Или в Edge/Chrome: меню → «Установить как приложение».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2.5 19h19l-1.5-4H4z"/></svg>Mac</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Mac.zip" download>Скачать ярлык</a><small>Распакуйте и откройте. Или в Safari: «Файл» → «Добавить в Dock».</small></td></tr>
+<tr><td data-l="Устройство"><span class="os"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Linux</span></td><td data-l="Установится">Ярлык VOID UP</td><td><a class="btn" href="VOIDUP-Linux.zip" download>Скачать ярлык</a><small>Распакуйте, правая кнопка → «Разрешить запуск». Или в Chrome: меню → «Установить».</small></td></tr>
+</tbody></table></section>
 
-<section><h2>Телефон</h2>
-<p>Android: скачайте приложение и разрешите установку.</p>
-<a class="btn" href="VOIDUP.apk" download>Скачать APK для Android</a>
-<p>iPhone и без установки: откройте VOID UP и добавьте значок.</p>
-<ul><li>Android (Chrome): ⋮ → «Добавить на гл. экран»</li>
-<li>iPhone (Safari): «Поделиться» → «На экран Домой»</li></ul>
-<a class="btn" href="https://slfjyu-163-245-59-238.a.2na.am">Открыть VOID UP</a></section>
+<section><h2>Без установки</h2>
+<p>Любой браузер открывает VOID UP сразу.</p>
+<a class="btn" href="https://6kgdjy-163-245-59-238.a.2na.am">Открыть VOID UP</a></section>
 
-<section><p>Код доступа я пришлю каждому лично. VOID UP отвечает, когда мой компьютер включён.</p></section>
-</main></body></html>
+<section><p>Чтобы войти, зарегистрируйтесь в приложении: почта и пароль. Я одобрю заявку, и можно пользоваться. VOID UP отвечает, когда мой компьютер включён.</p></section>
+</main>
+<script>
+(function(){
+var root=document.documentElement,tg=document.getElementById("tg"),st=document.getElementById("st"),ADDR="https://6kgdjy-163-245-59-238.a.2na.am";
+function get(k){try{return localStorage.getItem(k)||""}catch(e){return ""}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function season(){var d=new Date(),m=d.getMonth()+1,x=d.getDate();
+ if((m===12&&x>=15)||(m===1&&x<=10))return"newyear";if((m===10&&x>=25)||(m===11&&x===1))return"halloween";return""}
+function apply(){var v=get("th");if(!v)v=season()||(matchMedia("(prefers-color-scheme: light)").matches?"light":"");
+ if(v)root.setAttribute("data-th",v);else root.removeAttribute("data-th");tg.textContent=v==="light"?"Тёмная":"Светлая"}
+tg.onclick=function(){put("th",root.getAttribute("data-th")==="light"?"dark":"light");
+ if(get("th")==="dark")root.removeAttribute("data-th");else root.setAttribute("data-th","light");tg.textContent=get("th")==="light"?"Тёмная":"Светлая"};
+apply();
+function check(){var im=new Image(),done=false;
+ var t=setTimeout(function(){if(!done){done=true;set(false)}},7000);
+ function set(ok){st.className=ok?"on":"off";st.textContent=ok?"Войд на связи":"Войд спит: компьютер выключен. Загляни позже."}
+ im.onload=function(){if(!done){done=true;clearTimeout(t);set(true)}};
+ im.onerror=function(){if(!done){done=true;clearTimeout(t);set(false)}};
+ im.src=ADDR+"/icon192.png?"+Date.now()}
+check();setInterval(check,30000);
+})();
+</script>
+</body></html>
